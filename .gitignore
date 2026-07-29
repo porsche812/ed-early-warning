@@ -1,0 +1,43 @@
+# ============================================================
+# DATA -- never commit.
+# PhysioNet / AI Hub licenses prohibit redistribution.
+# ============================================================
+data/
+!data/**/.gitkeep
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.RData
+
+# model artifacts
+artifacts/
+*.h5
+*.keras
+*.pkl
+*.joblib
+mlruns/
+wandb/
+
+# secrets
+.env
+.env.*
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# notebooks
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+.idea/

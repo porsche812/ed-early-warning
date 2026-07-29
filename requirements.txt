@@ -1,0 +1,13 @@
+tensorflow
+numpy
+pandas
+scikit-learn
+pyarrow
+xgboost
+shap
+matplotlib
+seaborn
+pyyaml
+tqdm
+jupyterlab
+nbstripout
